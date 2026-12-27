@@ -1,3 +1,8 @@
+
+#deploy
+streamlit
+
+
 #utilization
 numpy
 pandas
@@ -18,8 +23,7 @@ bcrypt
 segno
 pillow
 
-#deploy
-streamlit
+
 
 #audio
 librosa
