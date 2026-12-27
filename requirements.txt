@@ -1,0 +1,26 @@
+#utilization
+numpy
+pandas
+
+#face-recognition
+scikit-learn
+dlib-bin 
+#alternate to dlib-bin
+#dlib-19.24.1-cp311-cp311-win_amd64.whl
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+#database
+supabase
+bcrypt
+
+#image-preprocessing
+segno
+pillow
+
+#deploy
+streamlit
+
+#audio
+librosa
+resemblyzer
